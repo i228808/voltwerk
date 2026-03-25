@@ -1,0 +1,368 @@
+{
+	"nav": {
+		"home": "Home",
+		"about": "About",
+		"services": "Services",
+		"documents": "Documents",
+		"contact": "Contact"
+	},
+	"hero": {
+		"headline": "Powering the Future of Electric Mobility",
+		"sub": "Precision-engineered power electronics for the next generation of EV and industrial systems.",
+		"cta_primary": "Explore Our Technology",
+		"cta_secondary": "Get in Touch"
+	},
+	"stats_bar": {
+		"items": [
+			{ "value": "62", "suffix": "+", "label": "Engineers & Scientists" },
+			{ "value": "14", "suffix": "", "label": "Patents Filed" },
+			{ "value": "98.5", "suffix": "%", "label": "Peak Inverter Efficiency" },
+			{ "value": "35", "suffix": "+", "label": "Projects Delivered" },
+			{ "value": "8", "suffix": "", "label": "OEM Partnerships" },
+			{ "value": "4", "suffix": "", "label": "Production Facilities" }
+		]
+	},
+	"about_teaser": {
+		"tag": "Who We Are",
+		"headline": "Engineering Excellence from Germany",
+		"text": "VoltWerk is a deep-tech startup building the critical power electronics that drive electric vehicles and industrial systems. Founded by engineers with decades of combined experience, we operate at the intersection of innovation and reliability — delivering solutions that meet the exacting standards of the automotive and energy industries.",
+		"cta": "Learn More About Us"
+	},
+	"services_section": {
+		"tag": "What We Do",
+		"headline": "Core Technologies",
+		"items": [
+			{
+				"title": "Power Electronics",
+				"desc": "High-efficiency inverters, converters, and power modules designed for EV drivetrains and grid-tied applications."
+			},
+			{
+				"title": "Motor Drive Systems",
+				"desc": "Integrated motor controllers with advanced field-oriented control algorithms for peak torque and efficiency."
+			},
+			{
+				"title": "Industrial Automation",
+				"desc": "Ruggedized control systems and sensor platforms for demanding manufacturing and process environments."
+			},
+			{
+				"title": "R&D Consulting",
+				"desc": "End-to-end engineering support from concept and simulation through prototyping, testing, and certification."
+			},
+			{
+				"title": "Battery Management",
+				"desc": "Intelligent BMS solutions for lithium-ion and solid-state battery packs with cell balancing and thermal monitoring."
+			},
+			{
+				"title": "EMC & Certification",
+				"desc": "Pre-compliance testing, EMI filtering, and full certification support for automotive and industrial standards."
+			}
+		]
+	},
+	"projects": {
+		"tag": "Featured Work",
+		"headline": "Projects That Define Our Craft",
+		"items": [
+			{
+				"title": "800V SiC Traction Inverter",
+				"client": "European OEM",
+				"category": "Automotive",
+				"desc": "Designed and delivered a 250kW silicon carbide traction inverter for a premium electric sedan platform, achieving 98.5% peak efficiency with 40% reduction in power module volume.",
+				"stats": ["250 kW", "98.5% Eff.", "800V DC", "SiC MOSFET"]
+			},
+			{
+				"title": "Bidirectional V2G Charger",
+				"client": "Energy Utility",
+				"category": "Energy",
+				"desc": "Developed a bidirectional vehicle-to-grid charging system enabling EV batteries to feed power back to the grid during peak demand, with galvanic isolation and grid code compliance.",
+				"stats": ["22 kW", "V2G Ready", "ISO 15118", "Bidirectional"]
+			},
+			{
+				"title": "High-Speed Motor Controller",
+				"client": "Tier 1 Supplier",
+				"category": "Automotive",
+				"desc": "Created an integrated motor controller for a 30,000 RPM permanent magnet synchronous motor, featuring advanced field-weakening algorithms and real-time torque ripple compensation.",
+				"stats": ["30k RPM", "FOC + MPC", "ASIL-D", "150 kW"]
+			},
+			{
+				"title": "Industrial Robot Power Unit",
+				"client": "Manufacturing Corp",
+				"category": "Industrial",
+				"desc": "Engineered a multi-axis servo drive system for collaborative robots, integrating six power stages with EtherCAT communication and sub-microsecond control loop timing.",
+				"stats": ["6-Axis", "EtherCAT", "<1μs Loop", "STO/SBC"]
+			},
+			{
+				"title": "Solid-State BMS Platform",
+				"client": "Battery Startup",
+				"category": "Energy",
+				"desc": "Built a next-generation battery management system for solid-state lithium battery packs, with AI-driven state-of-health prediction and thermal runaway prevention.",
+				"stats": ["96 Cells", "AI SoH", "±2mV Acc.", "CAN-FD"]
+			},
+			{
+				"title": "Aerospace DC-DC Converter",
+				"client": "Defense Contractor",
+				"category": "Aerospace",
+				"desc": "Delivered a radiation-hardened DC-DC converter for satellite power distribution, meeting DO-160G and MIL-STD-461G standards with triple modular redundancy.",
+				"stats": ["5 kW", "DO-160G", "TMR", "28V/270V"]
+			}
+		]
+	},
+	"differentiators": {
+		"tag": "Why VoltWerk",
+		"headline": "The VoltWerk Difference",
+		"items": [
+			{
+				"title": "Silicon Carbide First",
+				"desc": "We design with SiC and GaN semiconductors as the default, not an afterthought. Our thermal and gate-driver expertise squeezes maximum performance from wide-bandgap devices.",
+				"metric": "3x",
+				"metric_label": "Switching frequency vs. Si"
+			},
+			{
+				"title": "Simulation-Driven",
+				"desc": "Every design begins in simulation — SPICE, FEA, CFD, and system-level modeling ensure we catch issues before they become expensive hardware problems.",
+				"metric": "40%",
+				"metric_label": "Fewer prototype iterations"
+			},
+			{
+				"title": "Safety by Design",
+				"desc": "Functional safety isn't a checkbox we add later. From FMEA to ASIL-D compliance, safety architecture is built into every project from day one.",
+				"metric": "100%",
+				"metric_label": "First-pass certification rate"
+			},
+			{
+				"title": "Stuttgart Ecosystem",
+				"desc": "Located in Germany's automotive heartland, we collaborate directly with OEMs, Tier 1s, and research institutions including Fraunhofer and the University of Stuttgart.",
+				"metric": "15+",
+				"metric_label": "Institutional partnerships"
+			}
+		]
+	},
+	"insights": {
+		"tag": "Latest Insights",
+		"headline": "From the Engineering Desk",
+		"items": [
+			{
+				"title": "Why SiC MOSFETs Are Winning the 800V EV Race",
+				"category": "Whitepaper",
+				"date": "Mar 2025",
+				"read_time": "12 min read",
+				"excerpt": "An analysis of silicon carbide advantages in high-voltage EV architectures, including thermal performance data from our latest 250kW inverter."
+			},
+			{
+				"title": "Designing for EMC Compliance in EV Power Electronics",
+				"category": "Technical Note",
+				"date": "Feb 2025",
+				"read_time": "8 min read",
+				"excerpt": "Practical strategies for meeting CISPR 25 and ISO 11452 requirements without compromising switching performance or efficiency."
+			},
+			{
+				"title": "VoltWerk Expands R&D Facility in Stuttgart",
+				"category": "Company News",
+				"date": "Jan 2025",
+				"read_time": "3 min read",
+				"excerpt": "Our new 2,500m² facility doubles our prototyping capacity and adds dedicated EMC pre-compliance and environmental testing labs."
+			},
+			{
+				"title": "Model-Predictive Control for High-Speed PMSM Drives",
+				"category": "Research",
+				"date": "Dec 2024",
+				"read_time": "15 min read",
+				"excerpt": "How our MPC implementation achieves 12% better torque ripple reduction compared to conventional FOC at speeds above 20,000 RPM."
+			}
+		],
+		"read_more": "Read Article"
+	},
+	"marquee": {
+		"items": ["Power Electronics", "Motor Drives", "SiC & GaN", "800V Architecture", "ASIL-D Safety", "EV Inverters", "Battery Management", "Industrial Automation", "EMC Testing", "Thermal Design", "Simulation-Driven", "Made in Germany"]
+	},
+	"industries": {
+		"tag": "Industries",
+		"headline": "Where We Operate",
+		"items": [
+			{ "title": "Automotive & EV", "desc": "Drivetrain power electronics for passenger and commercial electric vehicles.", "projects": "18", "icon_label": "OEM" },
+			{ "title": "Energy & Grid", "desc": "Bidirectional converters and storage systems for renewable energy integration.", "projects": "7", "icon_label": "Grid" },
+			{ "title": "Industrial Manufacturing", "desc": "High-reliability automation and control for production-critical processes.", "projects": "6", "icon_label": "MFG" },
+			{ "title": "Aerospace & Defense", "desc": "Compact, lightweight power systems meeting stringent safety certifications.", "projects": "4", "icon_label": "A&D" }
+		]
+	},
+	"trust": {
+		"tag": "Trusted By",
+		"headline": "Partners & Certifications"
+	},
+	"cta_banner": {
+		"headline": "Ready to Engineer the Future?",
+		"sub": "Let's discuss how VoltWerk can power your next project.",
+		"btn": "Start a Conversation"
+	},
+	"about_page": {
+		"hero_tag": "Our Story",
+		"hero_headline": "Built by Engineers, for Engineers",
+		"hero_text": "VoltWerk was founded in 2021 in Stuttgart, Germany, with a clear mission: to build the power electronics infrastructure that the electric future demands. Today we are 62 engineers strong, with 14 patents and a track record of delivering production-ready power systems to some of Europe's most demanding OEMs.",
+		"hero_stats": [
+			{ "value": "2021", "label": "Founded" },
+			{ "value": "62", "label": "Team Members" },
+			{ "value": "14", "label": "Patents" }
+		],
+		"mission_label": "Our Mission",
+		"mission": "To accelerate the global transition to electric mobility by delivering power electronics that are more efficient, more reliable, and more precisely engineered than anything currently available.",
+		"vision_label": "Our Vision",
+		"vision": "A world where every electric system — from vehicles to factories to energy grids — runs on power electronics designed with uncompromising precision.",
+		"timeline_tag": "Milestones",
+		"timeline_headline": "Our Journey",
+		"timeline": [
+			{ "year": "2021", "title": "Founded in Stuttgart", "desc": "VoltWerk established by a team of ex-Bosch and ex-Siemens power electronics engineers with seed funding of €3.2M." },
+			{ "year": "2022", "title": "First Prototype", "desc": "Completed our flagship 800V SiC inverter prototype with 98.2% peak efficiency. Filed first 4 patents." },
+			{ "year": "2022", "title": "Series A", "desc": "Raised €12M Series A led by a leading European deep-tech fund. Grew team to 25 engineers." },
+			{ "year": "2023", "title": "ISO 26262 Certified", "desc": "Achieved ASIL-D functional safety certification for automotive power systems. First OEM design wins." },
+			{ "year": "2023", "title": "Production Launch", "desc": "Delivered first 10,000 units of our 250kW traction inverter to a premium European automaker." },
+			{ "year": "2024", "title": "Industrial Expansion", "desc": "Expanded into industrial automation with servo drives for collaborative robotics." },
+			{ "year": "2024", "title": "Series B", "desc": "Closed €28M Series B, bringing total funding to €43.2M. Team grew to 50+." },
+			{ "year": "2025", "title": "New R&D Facility", "desc": "Opened 2,500m² R&D center with EMC testing lab, environmental chamber, and high-power dynamometer." }
+		],
+		"team_tag": "Leadership",
+		"team_headline": "The Team",
+		"team": [
+			{ "name": "Dr. Markus Vogt", "role": "CEO & Co-Founder", "bio": "20+ years in automotive power electronics at Bosch and Continental. PhD in Electrical Engineering from KIT. Led development of power modules used in 500,000+ vehicles." },
+			{ "name": "Katrin Schwarz", "role": "CTO & Co-Founder", "bio": "Former Siemens lead engineer specializing in SiC and GaN semiconductor systems. Co-inventor on 8 patents. Regular speaker at PCIM and APEC conferences." },
+			{ "name": "Thomas Richter", "role": "VP Engineering", "bio": "Expert in motor drive systems with 15+ years in EV drivetrain development. Previously at ZF Friedrichshafen leading 800V inverter programs for European OEMs." },
+			{ "name": "Lena Fischer", "role": "Head of Operations", "bio": "Industrial operations specialist with deep experience in automotive supply chains. Former McKinsey consultant specializing in deep-tech manufacturing scale-up." },
+			{ "name": "Dr. Jonas Weber", "role": "Head of R&D", "bio": "PhD in Power Electronics from ETH Zurich. 12 publications in IEEE journals. Leads our advanced research in next-gen semiconductor packaging and thermal management." },
+			{ "name": "Michael Braun", "role": "VP Business Development", "bio": "15 years building partnerships in the European automotive ecosystem. Previously VP Sales at a Tier 1 power electronics supplier serving BMW, Daimler, and VW Group." }
+		],
+		"partners_tag": "Network",
+		"partners_headline": "Our Ecosystem",
+		"partners": [
+			"Fraunhofer IZM", "University of Stuttgart", "KIT Karlsruhe", "Infineon Technologies",
+			"Wolfspeed", "STMicroelectronics", "Rohm Semiconductor", "Texas Instruments",
+			"Altium", "ANSYS", "MathWorks", "dSPACE"
+		],
+		"values_tag": "Our Values",
+		"values_headline": "What Drives Us",
+		"values": [
+			{ "title": "Precision", "desc": "Every component, every calculation, every decision is made with exacting attention to detail. We measure twice, simulate thrice, and build once." },
+			{ "title": "Innovation", "desc": "We push the boundaries of what's possible in power electronics and control systems. If a better approach exists, we find it." },
+			{ "title": "Reliability", "desc": "Our solutions are built to perform under the most demanding conditions, every time. We design for the worst case, not the average case." },
+			{ "title": "Sustainability", "desc": "We engineer for a cleaner future — every percentage point of efficiency we gain reduces energy waste across millions of devices." }
+		]
+	},
+	"services_page": {
+		"hero_tag": "Services",
+		"hero_headline": "Engineering Solutions That Power Progress",
+		"hero_text": "From concept to certification, VoltWerk delivers end-to-end power electronics engineering for the industries that shape the future.",
+		"details": [
+			{
+				"title": "Power Electronics Design",
+				"text": "We design high-efficiency power conversion systems using the latest SiC and GaN semiconductor technologies. Our inverters, converters, and power modules achieve industry-leading efficiency ratings while maintaining the thermal performance and reliability required for automotive and industrial applications.",
+				"specs": ["Up to 98.5% peak efficiency", "800V / 400V architecture support", "SiC & GaN MOSFET platforms", "Liquid & air-cooled thermal management", "Custom gate driver design", "Multi-level topology options"]
+			},
+			{
+				"title": "Motor Drive Systems",
+				"text": "Our integrated motor drive solutions combine power stage hardware with advanced control software. Using field-oriented control (FOC) and model-predictive algorithms, we deliver maximum torque density and efficiency across the full operating range of permanent magnet and induction motors.",
+				"specs": ["Field-Oriented Control (FOC)", "Model-Predictive Control (MPC)", "PMSM & induction motor support", "Real-time diagnostics & monitoring", "Resolver & encoder interfaces", "Functional safety (ASIL-D)"]
+			},
+			{
+				"title": "Industrial Automation",
+				"text": "We build ruggedized power and control platforms for industrial environments where downtime is not an option. Our systems integrate seamlessly with existing PLC infrastructure while delivering the precision and responsiveness that modern manufacturing demands.",
+				"specs": ["IEC 61131-3 compliant", "EtherCAT & PROFINET interfaces", "Vibration & temperature hardened", "Predictive maintenance capable", "Multi-axis servo control", "Safety: SIL 3 / PLe"]
+			},
+			{
+				"title": "R&D & Consulting",
+				"text": "From feasibility studies to full product development, our engineering team partners with you at every stage. We bring deep domain expertise in power electronics, thermal simulation, EMC compliance, and functional safety to help you reach production faster and with fewer surprises.",
+				"specs": ["Concept-to-production support", "SPICE & FEA simulation", "EMC pre-compliance testing", "ISO 26262 / IEC 61508 guidance", "Thermal & reliability analysis", "Design reviews & DFMEA"]
+			}
+		],
+		"tools_tag": "Technology Stack",
+		"tools_headline": "Tools & Platforms",
+		"tools": [
+			{ "name": "Altium Designer", "category": "PCB Design" },
+			{ "name": "ANSYS", "category": "FEA / CFD" },
+			{ "name": "MATLAB/Simulink", "category": "Control Design" },
+			{ "name": "LTspice / PLECS", "category": "Circuit Simulation" },
+			{ "name": "dSPACE", "category": "HIL Testing" },
+			{ "name": "CANalyzer", "category": "Bus Analysis" },
+			{ "name": "SolidWorks", "category": "Mechanical Design" },
+			{ "name": "Git / CI-CD", "category": "Firmware DevOps" },
+			{ "name": "JIRA / Confluence", "category": "Project Mgmt" },
+			{ "name": "Polarion", "category": "Requirements" },
+			{ "name": "Zuken CR-8000", "category": "Multi-board" },
+			{ "name": "Python / C / C++", "category": "Embedded Dev" }
+		],
+		"process_tag": "Process",
+		"process_headline": "How We Work",
+		"process": [
+			{ "step": "01", "title": "Discovery", "desc": "We analyze your requirements, constraints, and performance targets to define the project scope.", "detail": "Stakeholder interviews, benchmarking, feasibility studies" },
+			{ "step": "02", "title": "Design", "desc": "Our team develops detailed electrical, mechanical, and thermal designs with simulation validation.", "detail": "Schematic capture, layout, SPICE simulation, DFMEA" },
+			{ "step": "03", "title": "Prototype", "desc": "Rapid prototyping and rigorous testing ensure the design meets every specification before production.", "detail": "PCB assembly, functional test, EMC pre-scan, env testing" },
+			{ "step": "04", "title": "Deliver", "desc": "We support certification, manufacturing ramp-up, and ongoing technical partnership.", "detail": "Type approval, DFM optimization, production monitoring" }
+		]
+	},
+	"contact_page": {
+		"hero_tag": "Contact",
+		"hero_headline": "Let's Build Something Powerful",
+		"hero_text": "Whether you have a specific project in mind or want to explore how VoltWerk can support your engineering goals, we'd like to hear from you.",
+		"form": {
+			"name": "Full Name",
+			"email": "Email Address",
+			"company": "Company",
+			"subject": "Subject",
+			"message": "Your Message",
+			"submit": "Send Message",
+			"success": "Message sent successfully. We'll be in touch within 24 hours.",
+			"required": "This field is required",
+			"invalid_email": "Please enter a valid email address"
+		},
+		"info": {
+			"title": "VoltWerk GmbH",
+			"address": "Industriestraße 42\n70565 Stuttgart, Germany",
+			"phone": "+49 711 123 4567",
+			"email": "info@voltwerk.de",
+			"hours": "Mon – Fri: 08:00 – 18:00 CET"
+		},
+		"faq_tag": "FAQ",
+		"faq_headline": "Common Questions",
+		"faq": [
+			{ "q": "What is the typical timeline for a power electronics project?", "a": "Most projects take 6–18 months from concept to production-ready design, depending on complexity and certification requirements. A simple converter may take 6 months; a full ASIL-D automotive inverter typically requires 12–18 months." },
+			{ "q": "Do you work with startups or only established OEMs?", "a": "We work with companies of all sizes. About 40% of our clients are startups and scale-ups. We offer flexible engagement models from pure consulting to full turnkey development." },
+			{ "q": "Can you support us through automotive certification?", "a": "Yes. We have in-house functional safety expertise and guide clients through ISO 26262 (ASIL-A through ASIL-D), IEC 61508, and other relevant standards. We've achieved a 100% first-pass certification rate." },
+			{ "q": "What semiconductor platforms do you work with?", "a": "We primarily design with SiC (Wolfspeed, Infineon, STMicroelectronics) and GaN (EPC, GaN Systems) devices. We also work with silicon IGBTs and MOSFETs where appropriate for the application." },
+			{ "q": "Where are your facilities located?", "a": "Our headquarters and main R&D center are in Stuttgart, Germany. We also have a satellite engineering office in Munich and production partnerships in Germany and Central Europe." },
+			{ "q": "Do you provide ongoing support after delivery?", "a": "Absolutely. We offer production monitoring, field failure analysis, firmware updates, and continuous improvement programs. Many of our client relationships span multiple product generations." }
+		]
+	},
+	"documents_page": {
+		"hero_tag": "Resources",
+		"hero_headline": "Document Center",
+		"hero_text": "Access technical datasheets, whitepapers, certification documents, and product manuals.",
+		"search_placeholder": "Search documents...",
+		"filters": {
+			"all": "All",
+			"datasheets": "Datasheets",
+			"whitepapers": "Whitepapers",
+			"certifications": "Certifications",
+			"manuals": "Manuals"
+		},
+		"no_results": "No documents match your search criteria.",
+		"download": "Download",
+		"stats": {
+			"total": "48",
+			"datasheets": "16",
+			"whitepapers": "12",
+			"certifications": "8",
+			"manuals": "12"
+		}
+	},
+	"footer": {
+		"newsletter_headline": "Stay in the Loop",
+		"newsletter_text": "Subscribe for engineering insights, product updates, and industry news.",
+		"newsletter_placeholder": "Enter your email",
+		"newsletter_btn": "Subscribe",
+		"newsletter_success": "You're subscribed! Thank you.",
+		"company": "VoltWerk GmbH",
+		"tagline": "Precision Power Electronics from Germany.",
+		"links_company": "Company",
+		"links_resources": "Resources",
+		"privacy": "Privacy Policy",
+		"imprint": "Imprint",
+		"terms": "Terms of Service",
+		"copyright": "© 2025 VoltWerk GmbH. All rights reserved."
+	}
+}

@@ -1,0 +1,368 @@
+{
+	"nav": {
+		"home": "Startseite",
+		"about": "Über Uns",
+		"services": "Leistungen",
+		"documents": "Dokumente",
+		"contact": "Kontakt"
+	},
+	"hero": {
+		"headline": "Die Zukunft der Elektromobilität antreiben",
+		"sub": "Präzisionsgefertigte Leistungselektronik für die nächste Generation von EV- und Industriesystemen.",
+		"cta_primary": "Unsere Technologie entdecken",
+		"cta_secondary": "Kontakt aufnehmen"
+	},
+	"stats_bar": {
+		"items": [
+			{ "value": "62", "suffix": "+", "label": "Ingenieure & Wissenschaftler" },
+			{ "value": "14", "suffix": "", "label": "Patente angemeldet" },
+			{ "value": "98.5", "suffix": "%", "label": "Spitzenwirkungsgrad" },
+			{ "value": "35", "suffix": "+", "label": "Projekte geliefert" },
+			{ "value": "8", "suffix": "", "label": "OEM-Partnerschaften" },
+			{ "value": "4", "suffix": "", "label": "Produktionsstandorte" }
+		]
+	},
+	"about_teaser": {
+		"tag": "Über Uns",
+		"headline": "Ingenieurskunst aus Deutschland",
+		"text": "VoltWerk ist ein Deep-Tech-Startup, das die kritische Leistungselektronik entwickelt, die Elektrofahrzeuge und Industriesysteme antreibt. Gegründet von Ingenieuren mit jahrzehntelanger Erfahrung arbeiten wir an der Schnittstelle von Innovation und Zuverlässigkeit — und liefern Lösungen, die den höchsten Anforderungen der Automobil- und Energiebranche gerecht werden.",
+		"cta": "Mehr über uns erfahren"
+	},
+	"services_section": {
+		"tag": "Unsere Leistungen",
+		"headline": "Kerntechnologien",
+		"items": [
+			{
+				"title": "Leistungselektronik",
+				"desc": "Hocheffiziente Wechselrichter, Wandler und Leistungsmodule für EV-Antriebsstränge und netzgekoppelte Anwendungen."
+			},
+			{
+				"title": "Motorantriebssysteme",
+				"desc": "Integrierte Motorregler mit fortschrittlichen feldorientierten Regelalgorithmen für maximales Drehmoment und Effizienz."
+			},
+			{
+				"title": "Industrieautomation",
+				"desc": "Robuste Steuerungssysteme und Sensorplattformen für anspruchsvolle Fertigungs- und Prozessumgebungen."
+			},
+			{
+				"title": "F&E-Beratung",
+				"desc": "Durchgängige Ingenieurunterstützung von Konzept und Simulation bis hin zu Prototyping, Prüfung und Zertifizierung."
+			},
+			{
+				"title": "Batteriemanagement",
+				"desc": "Intelligente BMS-Lösungen für Lithium-Ionen- und Feststoffbatterien mit Zellbalancing und Temperaturüberwachung."
+			},
+			{
+				"title": "EMV & Zertifizierung",
+				"desc": "Vorprüfungen, EMI-Filterung und vollständige Zertifizierungsunterstützung für Automobil- und Industriestandards."
+			}
+		]
+	},
+	"projects": {
+		"tag": "Referenzprojekte",
+		"headline": "Projekte, die unser Können definieren",
+		"items": [
+			{
+				"title": "800V SiC Traktions-Wechselrichter",
+				"client": "Europäischer OEM",
+				"category": "Automotive",
+				"desc": "Entwicklung und Lieferung eines 250kW Siliziumkarbid-Traktionswechselrichters für eine Premium-Elektrolimousine mit 98,5% Spitzenwirkungsgrad.",
+				"stats": ["250 kW", "98,5% Eff.", "800V DC", "SiC MOSFET"]
+			},
+			{
+				"title": "Bidirektionales V2G-Ladegerät",
+				"client": "Energieversorger",
+				"category": "Energy",
+				"desc": "Entwicklung eines bidirektionalen Vehicle-to-Grid-Ladesystems, das EV-Batterien ermöglicht, Strom bei Spitzenlast ins Netz zurückzuspeisen.",
+				"stats": ["22 kW", "V2G-fähig", "ISO 15118", "Bidirektional"]
+			},
+			{
+				"title": "Hochdrehzahl-Motorregler",
+				"client": "Tier-1-Zulieferer",
+				"category": "Automotive",
+				"desc": "Integrierter Motorregler für einen 30.000 U/min PMSM mit fortschrittlichen Feldschwächungsalgorithmen und Drehmomentwelligkeitskompensation.",
+				"stats": ["30k U/min", "FOC + MPC", "ASIL-D", "150 kW"]
+			},
+			{
+				"title": "Industrieroboter-Leistungseinheit",
+				"client": "Fertigungs-Konzern",
+				"category": "Industrial",
+				"desc": "Mehrachsiges Servoantriebssystem für kollaborative Roboter mit sechs Leistungsstufen und EtherCAT-Kommunikation.",
+				"stats": ["6-Achsen", "EtherCAT", "<1μs Regelung", "STO/SBC"]
+			},
+			{
+				"title": "Feststoff-BMS-Plattform",
+				"client": "Batterie-Startup",
+				"category": "Energy",
+				"desc": "BMS der nächsten Generation für Feststoff-Lithiumbatterien mit KI-gestützter Zustandsvorhersage und Schutz vor thermischem Durchgehen.",
+				"stats": ["96 Zellen", "KI SoH", "±2mV Gen.", "CAN-FD"]
+			},
+			{
+				"title": "Luft- und Raumfahrt DC-DC-Wandler",
+				"client": "Rüstungsunternehmen",
+				"category": "Aerospace",
+				"desc": "Strahlungsgehärteter DC-DC-Wandler für Satellitenleistungsverteilung nach DO-160G und MIL-STD-461G mit dreifacher modularer Redundanz.",
+				"stats": ["5 kW", "DO-160G", "TMR", "28V/270V"]
+			}
+		]
+	},
+	"differentiators": {
+		"tag": "Warum VoltWerk",
+		"headline": "Der VoltWerk-Unterschied",
+		"items": [
+			{
+				"title": "Siliziumkarbid zuerst",
+				"desc": "Wir entwickeln mit SiC- und GaN-Halbleitern als Standard, nicht als Nachgedanke. Unsere Thermal- und Gate-Driver-Expertise holt maximale Leistung aus Wide-Bandgap-Bauelementen.",
+				"metric": "3x",
+				"metric_label": "Schaltfrequenz vs. Si"
+			},
+			{
+				"title": "Simulationsgesteuert",
+				"desc": "Jeder Entwurf beginnt in der Simulation — SPICE, FEA, CFD und Systemmodellierung stellen sicher, dass Probleme vor der Hardware erkannt werden.",
+				"metric": "40%",
+				"metric_label": "Weniger Prototyp-Iterationen"
+			},
+			{
+				"title": "Safety by Design",
+				"desc": "Funktionale Sicherheit ist kein Checkbox. Von FMEA bis ASIL-D-Konformität wird die Sicherheitsarchitektur von Tag eins eingebaut.",
+				"metric": "100%",
+				"metric_label": "Erstzertifizierungsrate"
+			},
+			{
+				"title": "Stuttgarter Ökosystem",
+				"desc": "Im Herzen der deutschen Automobilindustrie gelegen, arbeiten wir direkt mit OEMs, Tier-1s und Forschungseinrichtungen zusammen.",
+				"metric": "15+",
+				"metric_label": "Institutspartnerschaften"
+			}
+		]
+	},
+	"insights": {
+		"tag": "Aktuelle Einblicke",
+		"headline": "Vom Engineering-Schreibtisch",
+		"items": [
+			{
+				"title": "Warum SiC-MOSFETs das 800V-EV-Rennen gewinnen",
+				"category": "Whitepaper",
+				"date": "Mär 2025",
+				"read_time": "12 Min. Lesezeit",
+				"excerpt": "Eine Analyse der Siliziumkarbid-Vorteile in Hochspannungs-EV-Architekturen mit thermischen Leistungsdaten unseres neuesten 250kW-Wechselrichters."
+			},
+			{
+				"title": "EMV-konformes Design in EV-Leistungselektronik",
+				"category": "Technical Note",
+				"date": "Feb 2025",
+				"read_time": "8 Min. Lesezeit",
+				"excerpt": "Praktische Strategien zur Erfüllung der CISPR-25- und ISO-11452-Anforderungen ohne Kompromisse bei Schaltleistung oder Effizienz."
+			},
+			{
+				"title": "VoltWerk erweitert F&E-Standort in Stuttgart",
+				"category": "Company News",
+				"date": "Jan 2025",
+				"read_time": "3 Min. Lesezeit",
+				"excerpt": "Unsere neue 2.500m²-Anlage verdoppelt unsere Prototyping-Kapazität und bietet dedizierte EMV- und Umweltprüflabore."
+			},
+			{
+				"title": "Modellprädiktive Regelung für Hochdrehzahl-PMSM",
+				"category": "Research",
+				"date": "Dez 2024",
+				"read_time": "15 Min. Lesezeit",
+				"excerpt": "Wie unsere MPC-Implementierung 12% bessere Drehmomentwelligkeitsreduzierung im Vergleich zu konventioneller FOC bei Drehzahlen über 20.000 U/min erreicht."
+			}
+		],
+		"read_more": "Artikel lesen"
+	},
+	"marquee": {
+		"items": ["Leistungselektronik", "Motorantriebe", "SiC & GaN", "800V Architektur", "ASIL-D Sicherheit", "EV-Wechselrichter", "Batteriemanagement", "Industrieautomation", "EMV-Prüfung", "Thermisches Design", "Simulationsgesteuert", "Made in Germany"]
+	},
+	"industries": {
+		"tag": "Branchen",
+		"headline": "Wo wir tätig sind",
+		"items": [
+			{ "title": "Automobil & EV", "desc": "Antriebsstrang-Leistungselektronik für PKW und Nutzfahrzeuge.", "projects": "18", "icon_label": "OEM" },
+			{ "title": "Energie & Netz", "desc": "Bidirektionale Wandler und Speichersysteme für die Integration erneuerbarer Energien.", "projects": "7", "icon_label": "Netz" },
+			{ "title": "Industriefertigung", "desc": "Hochzuverlässige Automatisierung und Steuerung für produktionskritische Prozesse.", "projects": "6", "icon_label": "MFG" },
+			{ "title": "Luft- & Raumfahrt", "desc": "Kompakte, leichte Leistungssysteme mit strengsten Sicherheitszertifizierungen.", "projects": "4", "icon_label": "L&R" }
+		]
+	},
+	"trust": {
+		"tag": "Vertrauen",
+		"headline": "Partner & Zertifizierungen"
+	},
+	"cta_banner": {
+		"headline": "Bereit, die Zukunft zu gestalten?",
+		"sub": "Lassen Sie uns besprechen, wie VoltWerk Ihr nächstes Projekt antreiben kann.",
+		"btn": "Gespräch starten"
+	},
+	"about_page": {
+		"hero_tag": "Unsere Geschichte",
+		"hero_headline": "Von Ingenieuren, für Ingenieure",
+		"hero_text": "VoltWerk wurde 2021 in Stuttgart gegründet, mit einer klaren Mission: die Leistungselektronik-Infrastruktur zu bauen, die die elektrische Zukunft erfordert. Heute sind wir 62 Ingenieure stark, mit 14 Patenten und einer Erfolgsbilanz bei der Lieferung produktionsreifer Leistungssysteme.",
+		"hero_stats": [
+			{ "value": "2021", "label": "Gegründet" },
+			{ "value": "62", "label": "Teammitglieder" },
+			{ "value": "14", "label": "Patente" }
+		],
+		"mission_label": "Unsere Mission",
+		"mission": "Die globale Wende zur Elektromobilität zu beschleunigen, indem wir Leistungselektronik liefern, die effizienter, zuverlässiger und präziser konstruiert ist als alles, was derzeit verfügbar ist.",
+		"vision_label": "Unsere Vision",
+		"vision": "Eine Welt, in der jedes elektrische System — von Fahrzeugen über Fabriken bis hin zu Energienetzen — mit Leistungselektronik betrieben wird, die mit kompromissloser Präzision entwickelt wurde.",
+		"timeline_tag": "Meilensteine",
+		"timeline_headline": "Unser Weg",
+		"timeline": [
+			{ "year": "2021", "title": "Gründung in Stuttgart", "desc": "VoltWerk von einem Team ehemaliger Bosch- und Siemens-Ingenieure mit 3,2M€ Seed-Finanzierung gegründet." },
+			{ "year": "2022", "title": "Erster Prototyp", "desc": "Fertigstellung des 800V-SiC-Wechselrichter-Prototyps mit 98,2% Spitzenwirkungsgrad. Erste 4 Patente angemeldet." },
+			{ "year": "2022", "title": "Series A", "desc": "12M€ Series-A-Runde von führendem europäischem Deep-Tech-Fonds. Team auf 25 Ingenieure gewachsen." },
+			{ "year": "2023", "title": "ISO 26262 Zertifiziert", "desc": "ASIL-D-Zertifizierung für funktionale Sicherheit in Automobil-Leistungssystemen erreicht. Erste OEM-Design-Wins." },
+			{ "year": "2023", "title": "Produktionsstart", "desc": "Erste 10.000 Einheiten des 250kW-Traktionswechselrichters an europäischen Premium-Autohersteller geliefert." },
+			{ "year": "2024", "title": "Industrielle Expansion", "desc": "Erweiterung in industrielle Automation mit Servoantrieben für kollaborative Robotik." },
+			{ "year": "2024", "title": "Series B", "desc": "28M€ Series-B-Runde abgeschlossen, Gesamtfinanzierung auf 43,2M€. Team auf 50+ gewachsen." },
+			{ "year": "2025", "title": "Neues F&E-Zentrum", "desc": "2.500m² F&E-Zentrum mit EMV-Labor, Klimakammer und Hochleistungs-Prüfstand eröffnet." }
+		],
+		"team_tag": "Führungsteam",
+		"team_headline": "Das Team",
+		"team": [
+			{ "name": "Dr. Markus Vogt", "role": "CEO & Mitgründer", "bio": "20+ Jahre in Automobil-Leistungselektronik bei Bosch und Continental. Promotion in Elektrotechnik am KIT. Leitete Entwicklung von Leistungsmodulen in 500.000+ Fahrzeugen." },
+			{ "name": "Katrin Schwarz", "role": "CTO & Mitgründerin", "bio": "Ehemalige Siemens-Leitingenieurin für SiC- und GaN-Halbleitersysteme. Miterfinderin von 8 Patenten. Regelmäßige Rednerin auf PCIM und APEC." },
+			{ "name": "Thomas Richter", "role": "VP Engineering", "bio": "Experte für Motorantriebssysteme mit 15+ Jahren EV-Antriebsstrangentwicklung. Zuvor bei ZF Friedrichshafen für 800V-Wechselrichterprogramme." },
+			{ "name": "Lena Fischer", "role": "Leiterin Betrieb", "bio": "Spezialistin für Industriebetrieb mit Automobil-Lieferkettenerfahrung. Ehemalige McKinsey-Beraterin für Deep-Tech-Fertigungsskalierung." },
+			{ "name": "Dr. Jonas Weber", "role": "Leiter F&E", "bio": "Promotion in Leistungselektronik an der ETH Zürich. 12 Veröffentlichungen in IEEE-Journalen. Leitet Forschung zu Halbleiterpackaging und Thermomanagement." },
+			{ "name": "Michael Braun", "role": "VP Geschäftsentwicklung", "bio": "15 Jahre Aufbau von Partnerschaften im europäischen Automobil-Ökosystem. Zuvor VP Vertrieb bei einem Tier-1-Leistungselektronik-Zulieferer." }
+		],
+		"partners_tag": "Netzwerk",
+		"partners_headline": "Unser Ökosystem",
+		"partners": [
+			"Fraunhofer IZM", "Universität Stuttgart", "KIT Karlsruhe", "Infineon Technologies",
+			"Wolfspeed", "STMicroelectronics", "Rohm Semiconductor", "Texas Instruments",
+			"Altium", "ANSYS", "MathWorks", "dSPACE"
+		],
+		"values_tag": "Unsere Werte",
+		"values_headline": "Was uns antreibt",
+		"values": [
+			{ "title": "Präzision", "desc": "Jede Komponente, jede Berechnung, jede Entscheidung wird mit höchster Sorgfalt getroffen. Wir messen zweimal, simulieren dreimal und bauen einmal." },
+			{ "title": "Innovation", "desc": "Wir erweitern die Grenzen des Möglichen in Leistungselektronik und Steuerungstechnik. Wenn es einen besseren Ansatz gibt, finden wir ihn." },
+			{ "title": "Zuverlässigkeit", "desc": "Unsere Lösungen sind gebaut, um unter den anspruchsvollsten Bedingungen zu funktionieren, jedes Mal. Wir entwickeln für den schlimmsten Fall." },
+			{ "title": "Nachhaltigkeit", "desc": "Wir entwickeln für eine sauberere Zukunft — jeder gewonnene Prozentpunkt an Effizienz reduziert Energieverschwendung über Millionen von Geräten." }
+		]
+	},
+	"services_page": {
+		"hero_tag": "Leistungen",
+		"hero_headline": "Ingenieursleistungen, die Fortschritt antreiben",
+		"hero_text": "Vom Konzept bis zur Zertifizierung liefert VoltWerk durchgängige Leistungselektronik-Engineering für zukunftsweisende Branchen.",
+		"details": [
+			{
+				"title": "Leistungselektronik-Design",
+				"text": "Wir entwickeln hocheffiziente Leistungswandlersysteme mit modernsten SiC- und GaN-Halbleitertechnologien. Unsere Wechselrichter, Wandler und Leistungsmodule erreichen branchenführende Wirkungsgrade bei gleichzeitiger Einhaltung der thermischen Leistung und Zuverlässigkeit.",
+				"specs": ["Bis zu 98,5% Spitzenwirkungsgrad", "800V / 400V Architektur", "SiC & GaN MOSFET Plattformen", "Flüssig- & Luftkühlung", "Kundenspezifische Gate-Treiber", "Mehrstufige Topologien"]
+			},
+			{
+				"title": "Motorantriebssysteme",
+				"text": "Unsere integrierten Motorantriebslösungen kombinieren Leistungsstufen-Hardware mit fortschrittlicher Steuerungssoftware. Mit FOC und MPC liefern wir maximale Drehmomentdichte und Effizienz über den gesamten Betriebsbereich.",
+				"specs": ["Feldorientierte Regelung (FOC)", "Modellprädiktive Regelung (MPC)", "PMSM & Asynchronmotor", "Echtzeit-Diagnose", "Resolver & Encoder", "Funktionale Sicherheit (ASIL-D)"]
+			},
+			{
+				"title": "Industrieautomation",
+				"text": "Wir bauen robuste Leistungs- und Steuerungsplattformen für industrielle Umgebungen, in denen Ausfallzeiten keine Option sind. Nahtlose Integration in bestehende SPS-Infrastruktur.",
+				"specs": ["IEC 61131-3 konform", "EtherCAT & PROFINET", "Vibrations- & Temperaturgehärtet", "Vorausschauende Wartung", "Mehrachsen-Servoregelung", "Sicherheit: SIL 3 / PLe"]
+			},
+			{
+				"title": "F&E & Beratung",
+				"text": "Von Machbarkeitsstudien bis zur vollständigen Produktentwicklung arbeitet unser Ingenieurteam in jeder Phase mit Ihnen zusammen.",
+				"specs": ["Konzept bis Produktion", "SPICE & FEA Simulation", "EMV-Vorprüfung", "ISO 26262 / IEC 61508", "Thermal- & Zuverlässigkeitsanalyse", "Design-Reviews & DFMEA"]
+			}
+		],
+		"tools_tag": "Technologie-Stack",
+		"tools_headline": "Tools & Plattformen",
+		"tools": [
+			{ "name": "Altium Designer", "category": "PCB-Design" },
+			{ "name": "ANSYS", "category": "FEA / CFD" },
+			{ "name": "MATLAB/Simulink", "category": "Regelungstechnik" },
+			{ "name": "LTspice / PLECS", "category": "Schaltungssimulation" },
+			{ "name": "dSPACE", "category": "HIL-Test" },
+			{ "name": "CANalyzer", "category": "Busanalyse" },
+			{ "name": "SolidWorks", "category": "Mechanik-Design" },
+			{ "name": "Git / CI-CD", "category": "Firmware DevOps" },
+			{ "name": "JIRA / Confluence", "category": "Projektmgmt" },
+			{ "name": "Polarion", "category": "Anforderungen" },
+			{ "name": "Zuken CR-8000", "category": "Multi-Board" },
+			{ "name": "Python / C / C++", "category": "Embedded Dev" }
+		],
+		"process_tag": "Prozess",
+		"process_headline": "Wie wir arbeiten",
+		"process": [
+			{ "step": "01", "title": "Analyse", "desc": "Wir analysieren Ihre Anforderungen, Einschränkungen und Leistungsziele zur Definition des Projektumfangs.", "detail": "Stakeholder-Interviews, Benchmarking, Machbarkeitsstudien" },
+			{ "step": "02", "title": "Entwurf", "desc": "Unser Team entwickelt detaillierte elektrische, mechanische und thermische Designs mit Simulationsvalidierung.", "detail": "Schaltplanerstellung, Layout, SPICE-Simulation, DFMEA" },
+			{ "step": "03", "title": "Prototyp", "desc": "Schnelles Prototyping und rigorose Tests stellen sicher, dass das Design jede Spezifikation erfüllt.", "detail": "PCB-Bestückung, Funktionstest, EMV-Vorscan, Umwelttest" },
+			{ "step": "04", "title": "Lieferung", "desc": "Wir unterstützen bei Zertifizierung, Produktionshochlauf und laufender technischer Partnerschaft.", "detail": "Typgenehmigung, DFM-Optimierung, Produktionsüberwachung" }
+		]
+	},
+	"contact_page": {
+		"hero_tag": "Kontakt",
+		"hero_headline": "Lassen Sie uns etwas Starkes bauen",
+		"hero_text": "Ob Sie ein konkretes Projekt im Sinn haben oder erkunden möchten, wie VoltWerk Ihre Ingenieursziele unterstützen kann — wir freuen uns auf Ihre Nachricht.",
+		"form": {
+			"name": "Vollständiger Name",
+			"email": "E-Mail-Adresse",
+			"company": "Unternehmen",
+			"subject": "Betreff",
+			"message": "Ihre Nachricht",
+			"submit": "Nachricht senden",
+			"success": "Nachricht erfolgreich gesendet. Wir melden uns innerhalb von 24 Stunden.",
+			"required": "Dieses Feld ist erforderlich",
+			"invalid_email": "Bitte geben Sie eine gültige E-Mail-Adresse ein"
+		},
+		"info": {
+			"title": "VoltWerk GmbH",
+			"address": "Industriestraße 42\n70565 Stuttgart, Deutschland",
+			"phone": "+49 711 123 4567",
+			"email": "info@voltwerk.de",
+			"hours": "Mo – Fr: 08:00 – 18:00 MEZ"
+		},
+		"faq_tag": "FAQ",
+		"faq_headline": "Häufige Fragen",
+		"faq": [
+			{ "q": "Was ist die typische Projektlaufzeit?", "a": "Die meisten Projekte dauern 6–18 Monate vom Konzept bis zum produktionsreifen Design, je nach Komplexität und Zertifizierungsanforderungen." },
+			{ "q": "Arbeiten Sie auch mit Startups?", "a": "Ja, etwa 40% unserer Kunden sind Startups und Scale-ups. Wir bieten flexible Engagement-Modelle von reiner Beratung bis zur vollständigen schlüsselfertigen Entwicklung." },
+			{ "q": "Können Sie uns durch die Automobil-Zertifizierung begleiten?", "a": "Ja. Wir haben interne Expertise für funktionale Sicherheit und begleiten Kunden durch ISO 26262, IEC 61508 und andere relevante Standards." },
+			{ "q": "Mit welchen Halbleiterplattformen arbeiten Sie?", "a": "Wir entwickeln primär mit SiC (Wolfspeed, Infineon, STMicroelectronics) und GaN (EPC, GaN Systems) Bauelementen." },
+			{ "q": "Wo befinden sich Ihre Standorte?", "a": "Unser Hauptsitz und F&E-Zentrum sind in Stuttgart. Wir haben auch ein Ingenieurbüro in München und Produktionspartnerschaften in Deutschland und Mitteleuropa." },
+			{ "q": "Bieten Sie laufenden Support nach Lieferung?", "a": "Absolut. Wir bieten Produktionsüberwachung, Feldausfallanalyse, Firmware-Updates und Programme zur kontinuierlichen Verbesserung." }
+		]
+	},
+	"documents_page": {
+		"hero_tag": "Ressourcen",
+		"hero_headline": "Dokumentencenter",
+		"hero_text": "Zugang zu technischen Datenblättern, Whitepapers, Zertifizierungsdokumenten und Produkthandbüchern.",
+		"search_placeholder": "Dokumente durchsuchen...",
+		"filters": {
+			"all": "Alle",
+			"datasheets": "Datenblätter",
+			"whitepapers": "Whitepapers",
+			"certifications": "Zertifizierungen",
+			"manuals": "Handbücher"
+		},
+		"no_results": "Keine Dokumente entsprechen Ihren Suchkriterien.",
+		"download": "Herunterladen",
+		"stats": {
+			"total": "48",
+			"datasheets": "16",
+			"whitepapers": "12",
+			"certifications": "8",
+			"manuals": "12"
+		}
+	},
+	"footer": {
+		"newsletter_headline": "Bleiben Sie informiert",
+		"newsletter_text": "Abonnieren Sie Engineering-Einblicke, Produkt-Updates und Branchennachrichten.",
+		"newsletter_placeholder": "Ihre E-Mail-Adresse",
+		"newsletter_btn": "Abonnieren",
+		"newsletter_success": "Sie sind angemeldet! Vielen Dank.",
+		"company": "VoltWerk GmbH",
+		"tagline": "Präzisions-Leistungselektronik aus Deutschland.",
+		"links_company": "Unternehmen",
+		"links_resources": "Ressourcen",
+		"privacy": "Datenschutz",
+		"imprint": "Impressum",
+		"terms": "AGB",
+		"copyright": "© 2025 VoltWerk GmbH. Alle Rechte vorbehalten."
+	}
+}
